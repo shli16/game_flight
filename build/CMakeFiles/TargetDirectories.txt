@@ -1,0 +1,3 @@
+/Users/safran/code/game/fligh/build/CMakeFiles/fligh.dir
+/Users/safran/code/game/fligh/build/CMakeFiles/edit_cache.dir
+/Users/safran/code/game/fligh/build/CMakeFiles/rebuild_cache.dir
